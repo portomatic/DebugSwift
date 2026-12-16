@@ -13,7 +13,7 @@ jobs:
   ci:
     # Keep the existing check name so branch protection keeps recognizing it.
     name: CI Build, Tests & Danger
-    runs-on: macos-15
+    runs-on: macos-15-w14
 
     steps:
       - name: Checkout pull request code
